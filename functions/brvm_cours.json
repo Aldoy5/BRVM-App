@@ -1,6 +1,6 @@
 {
-  "date_collecte": "2026-11-27T18:45:27.511Z",
-  "date_maj_source": "Dernière mise à jour : Vendredi, 27 novembre, 2026 - 18:30",
+  "date_collecte": "2026-11-30T22:09:32.637Z",
+  "date_maj_source": "Dernière mise à jour : Lundi, 30 novembre, 2026 - 22:01",
   "statut_seance": "FERMEE",
   "nb_titres": 48,
   "entetes_detectees": {
@@ -17,281 +17,281 @@
     {
       "code": "ABJC",
       "nom": "SERVAIR ABIDJAN  COTE D'IVOIRE",
-      "volume": 4331,
-      "cours_veille": 2400,
-      "cours_ouverture": 2590,
-      "cours_cloture": 2400,
-      "variation_pct": -7.34
+      "volume": 491,
+      "cours_veille": 2500,
+      "cours_ouverture": 2405,
+      "cours_cloture": 2545,
+      "variation_pct": 6.04
     },
     {
       "code": "BBGC",
       "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
-      "volume": 10928,
-      "cours_veille": 7700,
-      "cours_ouverture": 7700,
-      "cours_cloture": 7600,
-      "variation_pct": -1.3
+      "volume": 5158,
+      "cours_veille": 7855,
+      "cours_ouverture": 7600,
+      "cours_cloture": 7855,
+      "variation_pct": 3.36
     },
     {
       "code": "BICB",
       "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
-      "volume": 1310,
-      "cours_veille": 7100,
-      "cours_ouverture": 7000,
-      "cours_cloture": 7050,
-      "variation_pct": 0.71
+      "volume": 1394,
+      "cours_veille": 7055,
+      "cours_ouverture": 7100,
+      "cours_cloture": 7055,
+      "variation_pct": 0.07
     },
     {
       "code": "BICC",
       "nom": "BICI COTE D'IVOIRE",
-      "volume": 818,
-      "cours_veille": 28000,
-      "cours_ouverture": 28800,
-      "cours_cloture": 28200,
-      "variation_pct": -2.08
+      "volume": 618,
+      "cours_veille": 28200,
+      "cours_ouverture": 28195,
+      "cours_cloture": 28000,
+      "variation_pct": -0.71
     },
     {
       "code": "BNBC",
       "nom": "BERNABE COTE D'IVOIRE",
-      "volume": 93,
-      "cours_veille": 1650,
-      "cours_ouverture": 1545,
-      "cours_cloture": 1645,
-      "variation_pct": -0.9
+      "volume": 1111,
+      "cours_veille": 1700,
+      "cours_ouverture": 1660,
+      "cours_cloture": 1700,
+      "variation_pct": 3.34
     },
     {
       "code": "BOAB",
       "nom": "BANK OF AFRICA BENIN",
-      "volume": 1941,
-      "cours_veille": 8200,
-      "cours_ouverture": 7990,
-      "cours_cloture": 8150,
-      "variation_pct": 1.88
+      "volume": 5153,
+      "cours_veille": 8150,
+      "cours_ouverture": 8100,
+      "cours_cloture": 8170,
+      "variation_pct": 0.25
     },
     {
       "code": "BOABF",
       "nom": "BANK OF AFRICA BURKINA FASO",
-      "volume": 5844,
-      "cours_veille": 7180,
-      "cours_ouverture": 6800,
-      "cours_cloture": 7310,
-      "variation_pct": 7.5
+      "volume": 2396,
+      "cours_veille": 7200,
+      "cours_ouverture": 7300,
+      "cours_cloture": 7295,
+      "variation_pct": -0.21
     },
     {
       "code": "BOAC",
       "nom": "BANK OF AFRICA COTE D'IVOIRE",
-      "volume": 8365,
-      "cours_veille": 10590,
-      "cours_ouverture": 10590,
-      "cours_cloture": 10525,
-      "variation_pct": -0.61
+      "volume": 13387,
+      "cours_veille": 10700,
+      "cours_ouverture": 10525,
+      "cours_cloture": 10500,
+      "variation_pct": -0.24
     },
     {
       "code": "BOAM",
       "nom": "BANK OF AFRICA MALI",
-      "volume": 1381,
-      "cours_veille": 5150,
-      "cours_ouverture": 5200,
-      "cours_cloture": 5205,
-      "variation_pct": 1.07
+      "volume": 4753,
+      "cours_veille": 5500,
+      "cours_ouverture": 5250,
+      "cours_cloture": 5500,
+      "variation_pct": 5.67
     },
     {
       "code": "BOAN",
       "nom": "BANK OF AFRICA NIGER",
-      "volume": 3383,
-      "cours_veille": 4490,
-      "cours_ouverture": 4270,
-      "cours_cloture": 4495,
-      "variation_pct": 5.27
+      "volume": 1338,
+      "cours_veille": 4485,
+      "cours_ouverture": 4290,
+      "cours_cloture": 4480,
+      "variation_pct": -0.33
     },
     {
       "code": "BOAS",
       "nom": "BANK OF AFRICA SENEGAL",
-      "volume": 5330,
-      "cours_veille": 7400,
-      "cours_ouverture": 7495,
-      "cours_cloture": 7455,
-      "variation_pct": 0.68
+      "volume": 3211,
+      "cours_veille": 7410,
+      "cours_ouverture": 7200,
+      "cours_cloture": 7500,
+      "variation_pct": 0.6
     },
     {
       "code": "CABC",
       "nom": "SICABLE COTE D'IVOIRE",
-      "volume": 475,
+      "volume": 368,
       "cours_veille": 2500,
-      "cours_ouverture": 2450,
-      "cours_cloture": 2490,
-      "variation_pct": -0.4
+      "cours_ouverture": 2500,
+      "cours_cloture": 2500,
+      "variation_pct": 0.4
     },
     {
       "code": "CBIBF",
       "nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
-      "volume": 1048,
-      "cours_veille": 24000,
-      "cours_ouverture": 23000,
-      "cours_cloture": 24000,
-      "variation_pct": 4.12
+      "volume": 627,
+      "cours_veille": 25445,
+      "cours_ouverture": 23980,
+      "cours_cloture": 25800,
+      "variation_pct": 7.5
     },
     {
       "code": "CFAC",
       "nom": "CFAO MOTORS COTE D'IVOIRE",
-      "volume": 1991,
-      "cours_veille": 1100,
-      "cours_ouverture": 1160,
-      "cours_cloture": 1100,
-      "variation_pct": -5.17
+      "volume": 779,
+      "cours_veille": 1160,
+      "cours_ouverture": 1100,
+      "cours_cloture": 1160,
+      "variation_pct": 5.45
     },
     {
       "code": "CIEC",
       "nom": "CIE COTE D'IVOIRE",
-      "volume": 4895,
+      "volume": 2633,
       "cours_veille": 4230,
-      "cours_ouverture": 4250,
-      "cours_cloture": 4230,
-      "variation_pct": 4.44
+      "cours_ouverture": 4230,
+      "cours_cloture": 4250,
+      "variation_pct": 0.47
     },
     {
       "code": "ECOC",
       "nom": "ECOBANK COTE D'IVOIRE",
-      "volume": 1916,
-      "cours_veille": 14000,
-      "cours_ouverture": 14000,
-      "cours_cloture": 13900,
-      "variation_pct": -0.71
+      "volume": 1698,
+      "cours_veille": 13700,
+      "cours_ouverture": 13500,
+      "cours_cloture": 13700,
+      "variation_pct": -1.44
     },
     {
       "code": "ETIT",
       "nom": "Ecobank Transnational Incorporated TOGO",
-      "volume": 676857,
+      "volume": 482172,
       "cours_veille": 50,
       "cours_ouverture": 50,
       "cours_cloture": 50,
-      "variation_pct": -1.96
+      "variation_pct": 0
     },
     {
       "code": "FTSC",
       "nom": "FILTISAC COTE D'IVOIRE",
-      "volume": 931,
-      "cours_veille": 1370,
-      "cours_ouverture": 1350,
-      "cours_cloture": 1370,
-      "variation_pct": 1.48
+      "volume": 4477,
+      "cours_veille": 1350,
+      "cours_ouverture": 1370,
+      "cours_cloture": 1350,
+      "variation_pct": -1.46
     },
     {
       "code": "LNBB",
       "nom": "LOTERIE NATIONALE DU BENIN",
-      "volume": 5452,
-      "cours_veille": 3890,
-      "cours_ouverture": 3630,
-      "cours_cloture": 3890,
-      "variation_pct": -0.13
+      "volume": 567,
+      "cours_veille": 3845,
+      "cours_ouverture": 3890,
+      "cours_cloture": 3845,
+      "variation_pct": -1.16
     },
     {
       "code": "NEIC",
       "nom": "NEI-CEDA COTE D'IVOIRE",
-      "volume": 253,
-      "cours_veille": 1790,
-      "cours_ouverture": 1780,
-      "cours_cloture": 1780,
-      "variation_pct": -0.56
+      "volume": 498,
+      "cours_veille": 1665,
+      "cours_ouverture": 1770,
+      "cours_cloture": 1665,
+      "variation_pct": -6.46
     },
     {
       "code": "NSBC",
       "nom": "NSIA BANQUE COTE D'IVOIRE",
-      "volume": 2222,
-      "cours_veille": 16000,
-      "cours_ouverture": 16125,
-      "cours_cloture": 15995,
-      "variation_pct": -0.81
+      "volume": 5199,
+      "cours_veille": 15000,
+      "cours_ouverture": 15990,
+      "cours_cloture": 15000,
+      "variation_pct": -6.22
     },
     {
       "code": "NTLC",
       "nom": "NESTLE COTE D'IVOIRE",
-      "volume": 643,
-      "cours_veille": 11750,
+      "volume": 287,
+      "cours_veille": 11800,
       "cours_ouverture": 11800,
-      "cours_cloture": 11800,
-      "variation_pct": 0.85
+      "cours_cloture": 11850,
+      "variation_pct": 0.42
     },
     {
       "code": "ONTBF",
       "nom": "ONATEL BURKINA FASO",
-      "volume": 4445,
-      "cours_veille": 2950,
-      "cours_ouverture": 2745,
-      "cours_cloture": 2950,
-      "variation_pct": 1.9
+      "volume": 49342,
+      "cours_veille": 2800,
+      "cours_ouverture": 2945,
+      "cours_cloture": 2800,
+      "variation_pct": -5.08
     },
     {
       "code": "ORAC",
       "nom": "ORANGE COTE D'IVOIRE",
-      "volume": 921,
-      "cours_veille": 18000,
+      "volume": 3039,
+      "cours_veille": 18500,
       "cours_ouverture": 18000,
-      "cours_cloture": 17990,
-      "variation_pct": 4.62
+      "cours_cloture": 18300,
+      "variation_pct": 1.72
     },
     {
       "code": "ORGT",
       "nom": "ORAGROUP TOGO",
-      "volume": 3083,
-      "cours_veille": 2300,
-      "cours_ouverture": 2295,
-      "cours_cloture": 2310,
-      "variation_pct": 2.67
+      "volume": 868,
+      "cours_veille": 2310,
+      "cours_ouverture": 2255,
+      "cours_cloture": 2315,
+      "variation_pct": 0.22
     },
     {
       "code": "PALC",
       "nom": "PALM COTE D'IVOIRE",
-      "volume": 1155,
+      "volume": 652,
       "cours_veille": 7350,
-      "cours_ouverture": 7200,
-      "cours_cloture": 7350,
-      "variation_pct": 2.08
+      "cours_ouverture": 7350,
+      "cours_cloture": 7310,
+      "variation_pct": -0.54
     },
     {
       "code": "PRSC",
       "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
-      "volume": 1003,
+      "volume": 216,
       "cours_veille": 3500,
-      "cours_ouverture": 3300,
-      "cours_cloture": 3450,
-      "variation_pct": 4.55
+      "cours_ouverture": 3450,
+      "cours_cloture": 3500,
+      "variation_pct": 1.45
     },
     {
       "code": "SAFC",
       "nom": "SAFCA COTE D'IVOIRE",
-      "volume": 7485,
-      "cours_veille": 3115,
-      "cours_ouverture": 2855,
-      "cours_cloture": 3115,
-      "variation_pct": 7.41
+      "volume": 1738,
+      "cours_veille": 3300,
+      "cours_ouverture": 3100,
+      "cours_cloture": 3300,
+      "variation_pct": 5.94
     },
     {
       "code": "SCRC",
       "nom": "SUCRIVOIRE COTE D'IVOIRE",
-      "volume": 23019,
-      "cours_veille": 1425,
-      "cours_ouverture": 1460,
-      "cours_cloture": 1420,
-      "variation_pct": 1.79
+      "volume": 17082,
+      "cours_veille": 1375,
+      "cours_ouverture": 1405,
+      "cours_cloture": 1390,
+      "variation_pct": -2.11
     },
     {
       "code": "SDCC",
       "nom": "SODE COTE D'IVOIRE",
-      "volume": 924,
-      "cours_veille": 10210,
-      "cours_ouverture": 10500,
-      "cours_cloture": 10150,
-      "variation_pct": -0.59
+      "volume": 645,
+      "cours_veille": 10150,
+      "cours_ouverture": 10150,
+      "cours_cloture": 10005,
+      "variation_pct": -1.43
     },
     {
       "code": "SDSC",
       "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-      "volume": 12007,
-      "cours_veille": 2765,
-      "cours_ouverture": 2650,
-      "cours_cloture": 2755,
-      "variation_pct": 2.61
+      "volume": 2207,
+      "cours_veille": 2725,
+      "cours_ouverture": 2740,
+      "cours_cloture": 2725,
+      "variation_pct": -1.09
     },
     {
       "code": "SEMC",
@@ -305,29 +305,29 @@
     {
       "code": "SGBC",
       "nom": "SOCIETE GENERALE COTE D'IVOIRE",
-      "volume": 2039,
-      "cours_veille": 36500,
-      "cours_ouverture": 36500,
-      "cours_cloture": 36200,
-      "variation_pct": -0.82
+      "volume": 3515,
+      "cours_veille": 36200,
+      "cours_ouverture": 35500,
+      "cours_cloture": 36000,
+      "variation_pct": -0.55
     },
     {
       "code": "SHEC",
       "nom": "VIVO ENERGY COTE D'IVOIRE",
-      "volume": 6635,
-      "cours_veille": 1800,
-      "cours_ouverture": 1665,
-      "cours_cloture": 1780,
-      "variation_pct": -0.84
+      "volume": 2203,
+      "cours_veille": 1750,
+      "cours_ouverture": 1780,
+      "cours_cloture": 1750,
+      "variation_pct": -1.69
     },
     {
       "code": "SIBC",
       "nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
-      "volume": 11064,
-      "cours_veille": 7105,
-      "cours_ouverture": 7600,
-      "cours_cloture": 7115,
-      "variation_pct": -7.36
+      "volume": 5072,
+      "cours_veille": 7200,
+      "cours_ouverture": 7115,
+      "cours_cloture": 7200,
+      "variation_pct": 1.19
     },
     {
       "code": "SICC",
@@ -341,110 +341,110 @@
     {
       "code": "SIVC",
       "nom": "ERIUM COTE D’IVOIRE",
-      "volume": 922,
-      "cours_veille": 1365,
-      "cours_ouverture": 1365,
-      "cours_cloture": 1365,
-      "variation_pct": 0
+      "volume": 2423,
+      "cours_veille": 1265,
+      "cours_ouverture": 1265,
+      "cours_cloture": 1265,
+      "variation_pct": -7.33
     },
     {
       "code": "SLBC",
       "nom": "SOLIBRA COTE D'IVOIRE",
-      "volume": 218,
-      "cours_veille": 35500,
-      "cours_ouverture": 34005,
-      "cours_cloture": 35000,
-      "variation_pct": 2.93
+      "volume": 409,
+      "cours_veille": 34990,
+      "cours_ouverture": 34990,
+      "cours_cloture": 34500,
+      "variation_pct": -1.43
     },
     {
       "code": "SMBC",
       "nom": "SMB COTE D'IVOIRE",
-      "volume": 1212,
-      "cours_veille": 17320,
-      "cours_ouverture": 17395,
-      "cours_cloture": 17320,
-      "variation_pct": -0.43
+      "volume": 402,
+      "cours_veille": 16555,
+      "cours_ouverture": 16350,
+      "cours_cloture": 16555,
+      "variation_pct": -4.42
     },
     {
       "code": "SNTS",
       "nom": "SONATEL SENEGAL",
-      "volume": 98876,
-      "cours_veille": 3515,
-      "cours_ouverture": 3650,
-      "cours_cloture": 3575,
-      "variation_pct": -3.12
+      "volume": 112228,
+      "cours_veille": 3600,
+      "cours_ouverture": 3575,
+      "cours_cloture": 3600,
+      "variation_pct": 0.7
     },
     {
       "code": "SOGC",
       "nom": "SOGB COTE D'IVOIRE",
-      "volume": 624,
-      "cours_veille": 7225,
-      "cours_ouverture": 7225,
-      "cours_cloture": 7230,
-      "variation_pct": 0
+      "volume": 2113,
+      "cours_veille": 7200,
+      "cours_ouverture": 7230,
+      "cours_cloture": 7150,
+      "variation_pct": -1.11
     },
     {
       "code": "SPHC",
       "nom": "SAPH COTE D'IVOIRE",
-      "volume": 2111,
-      "cours_veille": 7600,
-      "cours_ouverture": 7450,
-      "cours_cloture": 7600,
-      "variation_pct": 2.01
+      "volume": 1892,
+      "cours_veille": 7505,
+      "cours_ouverture": 7600,
+      "cours_cloture": 7505,
+      "variation_pct": -1.25
     },
     {
       "code": "STAC",
       "nom": "SETAO COTE D'IVOIRE",
-      "volume": 2927,
-      "cours_veille": 2390,
-      "cours_ouverture": 2380,
-      "cours_cloture": 2390,
-      "variation_pct": 0
+      "volume": 917,
+      "cours_veille": 2350,
+      "cours_ouverture": 2385,
+      "cours_cloture": 2350,
+      "variation_pct": -1.67
     },
     {
       "code": "STBC",
       "nom": "SITAB COTE D'IVOIRE",
-      "volume": 447,
+      "volume": 235,
       "cours_veille": 20000,
       "cours_ouverture": 20000,
-      "cours_cloture": 20000,
-      "variation_pct": 0
+      "cours_cloture": 20200,
+      "variation_pct": 1
     },
     {
       "code": "TTLC",
       "nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-      "volume": 1443,
-      "cours_veille": 2900,
-      "cours_ouverture": 2940,
-      "cours_cloture": 2900,
-      "variation_pct": -1.69
+      "volume": 1431,
+      "cours_veille": 2940,
+      "cours_ouverture": 2945,
+      "cours_cloture": 2960,
+      "variation_pct": 2.07
     },
     {
       "code": "TTLS",
       "nom": "TOTALENERGIES MARKETING SENEGAL",
-      "volume": 4081,
-      "cours_veille": 3315,
-      "cours_ouverture": 3500,
-      "cours_cloture": 3315,
-      "variation_pct": -5.29
+      "volume": 1111,
+      "cours_veille": 3445,
+      "cours_ouverture": 3315,
+      "cours_cloture": 3445,
+      "variation_pct": 3.92
     },
     {
       "code": "UNLC",
       "nom": "UNILEVER COTE D'IVOIRE",
-      "volume": 8,
+      "volume": 0,
       "cours_veille": 38850,
-      "cours_ouverture": 38855,
+      "cours_ouverture": 0,
       "cours_cloture": 38850,
       "variation_pct": 0
     },
     {
       "code": "UNXC",
       "nom": "UNIWAX COTE D'IVOIRE",
-      "volume": 7679,
-      "cours_veille": 1700,
-      "cours_ouverture": 1690,
-      "cours_cloture": 1700,
-      "variation_pct": 0.59
+      "volume": 3238,
+      "cours_veille": 1685,
+      "cours_ouverture": 1580,
+      "cours_cloture": 1690,
+      "variation_pct": -0.59
     }
   ]
 }
